@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: http://akyarchive.com/kanoarchieve/sitemap.xml
+# In production, please replace http://akyarchive.com with your actual domain name.

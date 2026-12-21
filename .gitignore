@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+/akyarchi_kano.sql
+/uploads/
+*.log
+Thumbs.db
+.DS_Store
